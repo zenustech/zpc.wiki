@@ -19,4 +19,4 @@ mkdir build && cd build
 cmake ..
 make -j 4
 ```
-> tested gcc10.2, clang++-11
+> tested gcc10.2, clang++-11, clang++-12
