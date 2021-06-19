@@ -1,7 +1,7 @@
 ### Windows 10
 ```
 mkdir build && cd build
-cmake .. -G "Visual Studio 16 2019" -A x64
+cmake .. -G "Visual Studio 16 2019 Win64"
 cmake --build . --parallel 4 --config Release
 ```
 > tested msvc2019-clang
