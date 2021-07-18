@@ -17,6 +17,10 @@ For cuda execution policy, additional settings include *device(ProcID)*, etc.
 ## Usage
 To utilize the execution policy for fast and convenient parallel execution, 
 ```cpp
+#include "zensim/execution/ExecutionPolicy.hpp"
+// or #include "zensim/cuda/execution/ExecutionPolicy.cuh"
+// or #include "zensim/omp/execution/ExecutionPolicy.hpp"
+
 Vector<T> someContainer{...};
 constexpr execspace_e space = ...;
 auto execPol = par_exec(tag<space>);
