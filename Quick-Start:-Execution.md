@@ -6,13 +6,15 @@ Every execution policy class should provide implementations for the following pa
 * reduce
 * scan (exclusive and inclusive)
 * radix_sort (and its variant radix_sort_pair)
-* merge_sort (to be done)
+* merge_sort (and its variant merge_sort_pair)
 
 A policy class object can be configured at runtime. Common settings include:
 * sync(bool): specifies whether its execution is synchronous to the host thread that issues the execution when complete.
 * profile(bool): specifies whether to profile and print the timings of the executions issues.
 
 For cuda execution policy, additional settings include *device(ProcID)*, etc.
+
+Note that currently host-side radix sort does not support floating points yet.
 
 ## Usage
 To utilize the execution policy for fast and convenient parallel execution, 
