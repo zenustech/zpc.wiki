@@ -1,11 +1,11 @@
 ### Windows 10/11
 ```
 mkdir build && cd build
-cmake .. -G "Visual Studio 17 2022" -A x64
+cmake .. -G "Ninja" -A x64
 cmake --build . --parallel 4 --config Release
 ```
-> Tested msvc2019, msvc2022, msvc2019-cl and msvc2022-cla
-> Add *-DCMAKE_TOOLCHAIN_FILE=<PATH_TO_VCPKG>\scripts\buildsystems\vcpkg.cmake -DVCPKG_TARGET_TRIPLET=x64-windows* if using vcpkg as the cpp package manager. 
+> Tested msvc2019, msvc2022, msvc2019-cl and msvc2022-cl
+> Add *-DCMAKE_TOOLCHAIN_FILE=<PATH_TO_VCPKG>\scripts\buildsystems\vcpkg.cmake -DVCPKG_TARGET_TRIPLET=x64-windows* if using vcpkg as the cpp package manager.
 
 Or open "x64 Native Tools Command Prompt for VS 2022", enter
 ```
